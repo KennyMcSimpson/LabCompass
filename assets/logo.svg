@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="LabCompass logo">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+    <linearGradient id="needleN" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#0284c7"/>
+    </linearGradient>
+    <linearGradient id="needleS" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e2e8f0"/>
+      <stop offset="100%" stop-color="#94a3b8"/>
+    </linearGradient>
+  </defs>
+  <rect x="6" y="6" width="116" height="116" rx="28" fill="url(#bg)" stroke="#334155" stroke-width="2"/>
+  <circle cx="64" cy="64" r="42" fill="none" stroke="url(#ring)" stroke-width="4" stroke-dasharray="110 18" stroke-linecap="round"/>
+  <path d="M98 40 L105 49 L93 49 Z" fill="#10b981"/>
+  <path d="M30 88 L23 79 L35 79 Z" fill="#38bdf8"/>
+  <circle cx="64" cy="22" r="2.5" fill="#94a3b8"/>
+  <circle cx="106" cy="64" r="2.5" fill="#94a3b8"/>
+  <circle cx="64" cy="106" r="2.5" fill="#94a3b8"/>
+  <circle cx="22" cy="64" r="2.5" fill="#94a3b8"/>
+  <polygon points="64,30 75,64 64,58 53,64" fill="url(#needleN)"/>
+  <polygon points="64,98 75,64 64,70 53,64" fill="url(#needleS)"/>
+  <circle cx="64" cy="64" r="6" fill="#0f172a" stroke="#38bdf8" stroke-width="3"/>
+</svg>

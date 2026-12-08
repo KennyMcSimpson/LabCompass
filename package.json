@@ -1,0 +1,55 @@
+{
+  "name": "lab-compass",
+  "version": "0.1.0",
+  "description": "Zero-LLM causal rigor and anti-drift guardrails for AI-assisted ML and scientific research: hypothesis & bidirectional lesion audit, drop-in isolation diff check, unified benchmark integrity, 12-rule Python AST preflight, and sealed-eval locks.",
+  "type": "module",
+  "license": "MIT",
+  "author": "KennyMcSimpson",
+  "homepage": "https://github.com/KennyMcSimpson/LabCompass#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/KennyMcSimpson/LabCompass.git"
+  },
+  "bugs": {
+    "url": "https://github.com/KennyMcSimpson/LabCompass/issues"
+  },
+  "keywords": [
+    "ai-research",
+    "machine-learning",
+    "reproducibility",
+    "causal-rigor",
+    "anti-drift",
+    "ast-linter",
+    "antigravity-plugin",
+    "claude-code",
+    "codex",
+    "zero-dependency"
+  ],
+  "engines": {
+    "node": ">=22.15.0"
+  },
+  "bin": {
+    "compass": "bin/compass.mjs",
+    "lab-compass": "bin/compass.mjs"
+  },
+  "files": [
+    "plugin.json",
+    "hooks.json",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE",
+    "assets/",
+    "bin/",
+    "core/",
+    "data/",
+    "hooks/",
+    "scripts/ast_research_lint.py",
+    "skills/"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "scan": "node scripts/release_hygiene_scan.mjs",
+    "demo": "node bin/compass.mjs demo",
+    "doctor": "node bin/compass.mjs doctor"
+  }
+}

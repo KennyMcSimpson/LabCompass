@@ -1,0 +1,23 @@
+{
+  "lab-compass": {
+    "PreToolUse": [
+      {
+        "matcher": "run_command|Bash|read_file|view_file|grep_search|find_by_name|list_dir|write_file|edit_file|write_to_file|replace_file_content|multi_replace_file_content|Read|Write|Edit|MultiEdit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node ./hooks/dispatch.mjs --host antigravity --event pre-tool",
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "type": "command",
+        "command": "node ./hooks/dispatch.mjs --host antigravity --event stop",
+        "timeout": 5
+      }
+    ]
+  }
+}

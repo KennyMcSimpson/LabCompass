@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 270" width="960" height="270" role="img" aria-label="LabCompass Four-Stage Zero-LLM Causal Rigor Pipeline (Dark)">
+  <defs>
+    <linearGradient id="bgD" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1120"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <marker id="arrowD" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#38bdf8"/>
+    </marker>
+    <marker id="arrowGreenD" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 9 5 L 0 9 z" fill="#10b981"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="960" height="270" rx="16" fill="url(#bgD)" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="28" y="34" fill="#f8fafc" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="16" font-weight="700">LabCompass: Zero-LLM Causal Rigor &amp; Anti-Drift Pipeline</text>
+  <text x="932" y="34" text-anchor="end" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">0 API Keys · 0 npm Deps · &lt;200ms</text>
+
+  <!-- Card 1 -->
+  <rect x="28" y="56" width="206" height="142" rx="12" fill="#0f172a" stroke="#38bdf8" stroke-width="1.5"/>
+  <rect x="42" y="70" width="58" height="20" rx="10" fill="#0369a1"/>
+  <text x="71" y="84" text-anchor="middle" fill="#e0f2fe" font-family="ui-monospace, monospace" font-size="11" font-weight="700">STAGE 1</text>
+  <text x="42" y="110" fill="#f8fafc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="700">Compass &amp; Hypothesis</text>
+  <text x="42" y="131" fill="#cbd5e1" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">• SHA-256 locked mainline</text>
+  <text x="42" y="149" fill="#cbd5e1" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">• 4-slot competing causes</text>
+  <text x="42" y="167" fill="#cbd5e1" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">• Step-1 lesion metric</text>
+  <text x="42" y="185" fill="#7dd3fc" font-family="ui-monospace, monospace" font-size="11">compass init | hypothesis</text>
+
+  <!-- Arrow 1->2 -->
+  <line x1="234" y1="127" x2="256" y2="127" stroke="#38bdf8" stroke-width="2" marker-end="url(#arrowD)"/>
+
+  <!-- Card 2 -->
+  <rect x="260" y="56" width="206" height="142" rx="12" fill="#0f172a" stroke="#818cf8" stroke-width="1.5"/>
+  <rect x="274" y="70" width="58" height="20" rx="10" fill="#4338ca"/>
+  <text x="303" y="84" text-anchor="middle" fill="#e0e7ff" font-family="ui-monospace, monospace" font-size="11" font-weight="700">STAGE 2</text>
+  <text x="274" y="110" fill="#f8fafc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="700">Pre-Run AST &amp; Drop-In</text>
+  <text x="274" y="131" fill="#cbd5e1" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">• 12-rule ML AST linter</text>
+  <text x="274" y="149" fill="#cbd5e1" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">• Capacity-creep diff guard</text>
+  <text x="274" y="167" fill="#cbd5e1" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">• Corpus overlap &amp; license</text>
+  <text x="274" y="185" fill="#a5b4fc" font-family="ui-monospace, monospace" font-size="11">compass check | audit-diff</text>
+
+  <!-- Arrow 2->3 -->
+  <line x1="466" y1="127" x2="488" y2="127" stroke="#38bdf8" stroke-width="2" marker-end="url(#arrowD)"/>
+
+  <!-- Card 3 -->
+  <rect x="492" y="56" width="206" height="142" rx="12" fill="#0f172a" stroke="#f59e0b" stroke-width="1.5"/>
+  <rect x="506" y="70" width="58" height="20" rx="10" fill="#b45309"/>
+  <text x="535" y="84" text-anchor="middle" fill="#fef3c7" font-family="ui-monospace, monospace" font-size="11" font-weight="700">STAGE 3</text>
+  <text x="506" y="110" fill="#f8fafc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="700">Unified Benchmark</text>
+  <text x="506" y="131" fill="#cbd5e1" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">• No per-task cherry-pick</text>
+  <text x="506" y="149" fill="#cbd5e1" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">• Denominator parity check</text>
+  <text x="506" y="167" fill="#cbd5e1" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">• Counterexamples surfaced</text>
+  <text x="506" y="185" fill="#fcd34d" font-family="ui-monospace, monospace" font-size="11">compass bench-check</text>
+
+  <!-- Arrow 3->4 -->
+  <line x1="698" y1="127" x2="720" y2="127" stroke="#38bdf8" stroke-width="2" marker-end="url(#arrowD)"/>
+
+  <!-- Card 4 -->
+  <rect x="724" y="56" width="208" height="142" rx="12" fill="#0f172a" stroke="#10b981" stroke-width="1.5"/>
+  <rect x="738" y="70" width="58" height="20" rx="10" fill="#047857"/>
+  <text x="767" y="84" text-anchor="middle" fill="#d1fae5" font-family="ui-monospace, monospace" font-size="11" font-weight="700">STAGE 4</text>
+  <text x="738" y="110" fill="#f8fafc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="700">Bidirectional Audit</text>
+  <text x="738" y="131" fill="#cbd5e1" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">• Verify Step-1 lesion fell</text>
+  <text x="738" y="149" fill="#cbd5e1" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">• Anti-stacking breaker</text>
+  <text x="738" y="167" fill="#cbd5e1" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">• Sealed-eval watermark</text>
+  <text x="738" y="185" fill="#6ee7b7" font-family="ui-monospace, monospace" font-size="11">compass verify-gain</text>
+
+  <!-- Bidirectional feedback loop bar -->
+  <path d="M 828 198 L 828 232 L 131 232 L 131 204" fill="none" stroke="#10b981" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrowGreenD)"/>
+  <rect x="275" y="218" width="410" height="26" rx="13" fill="#064e3b" stroke="#10b981" stroke-width="1"/>
+  <text x="480" y="235" text-anchor="middle" fill="#d1fae5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" font-weight="600">Bidirectional Closed Loop: Gains must reduce Step-1 lesion or revise root hypothesis</text>
+</svg>

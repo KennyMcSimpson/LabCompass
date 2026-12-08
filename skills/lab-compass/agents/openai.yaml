@@ -1,0 +1,4 @@
+interface:
+  display_name: "LabCompass"
+  short_description: "Zero-LLM causal rigor and anti-drift research guardrails"
+  default_prompt: "Use $lab-compass to lock the research compass, audit causal claims and code/benchmark integrity, and guide disciplined iteration."

@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-08",
+  "note": "Public starter registry of documented pretraining-corpus overlaps and license guardrails. Extend per project via .research/packs/*.json or --pack <path>.",
+  "backbones": {
+    "clip-laion": {
+      "displayName": "OpenCLIP (LAION-2B / DataComp)",
+      "aliases": ["openclip", "clip-laion", "laion-2b", "laion2b"],
+      "pretrainDatasets": ["imagenet", "imagenet-1k", "flickr30k", "coco", "mscoco", "conceptual-captions"],
+      "overlapSource": "LAION-2B web-scale pretraining contains documented near-duplicates of ImageNet/COCO/Flickr30k; disclose overlap rather than claiming zero-leakage OOD.",
+      "license": null
+    },
+    "dinov2": {
+      "displayName": "DINOv2 (LVD-142M)",
+      "aliases": ["dinov2", "dinov2-vitb14", "dinov2-vitl14", "dinov2-vitg14"],
+      "pretrainDatasets": ["imagenet", "imagenet-1k", "imagenet-22k", "ade20k", "cityscapes", "nyudepthv2", "mapillary"],
+      "overlapSource": "DINOv2 LVD-142M curation explicitly retrieves images seeded from ImageNet-22k, ADE20K, Cityscapes, and NYU Depth v2 (Oquab et al., TMLR 2024).",
+      "license": null
+    },
+    "roberta": {
+      "displayName": "RoBERTa / BookCorpus + CC-News + OpenWebText",
+      "aliases": ["roberta", "roberta-base", "roberta-large"],
+      "pretrainDatasets": ["wikitext", "wikitext-103", "bookcorpus", "openwebtext"],
+      "overlapSource": "Pretrained on English Wikipedia, BookCorpus, CC-News, and OpenWebText; check downstream language-modeling perplexity splits for direct overlap.",
+      "license": null
+    },
+    "whisper": {
+      "displayName": "Whisper (680k-hour weakly supervised speech)",
+      "aliases": ["whisper", "whisper-small", "whisper-medium", "whisper-large", "whisper-large-v3"],
+      "pretrainDatasets": ["librispeech", "commonvoice", "voxpopuli", "tedlium"],
+      "overlapSource": "Weakly supervised web speech corpus; verify speaker/transcript overlap before claiming strict unseen-domain generalization.",
+      "license": null
+    },
+    "llama-3": {
+      "displayName": "Llama 3 Family",
+      "aliases": ["llama3", "llama-3", "llama-3.1", "llama-3.2", "llama3-8b", "llama3-70b"],
+      "pretrainDatasets": ["wikipedia", "commoncrawl", "c4", "github-public"],
+      "overlapSource": "15T+ web-token pretraining; check public benchmark contamination before reporting zero-shot claims on older web-indexed QA sets.",
+      "license": {
+        "name": "Meta Llama 3 Community License",
+        "forbiddenPatterns": [
+          "\\bdistill[_-]?(?:into|to)[_-]?(?:non[_-]?llama|external[_-]?model)\\b"
+        ],
+        "reason": "Llama 3 Community License restricts using outputs to train or improve non-Llama models; verify license compliance before cross-family distillation."
+      }
+    }
+  },
+  "datasetAliases": {
+    "imagenet": ["imagenet", "imagenet-1k", "imagenet1k", "ilsvrc2012"],
+    "imagenet-22k": ["imagenet-22k", "imagenet22k", "in22k"],
+    "coco": ["coco", "mscoco", "ms-coco", "coco2017"],
+    "flickr30k": ["flickr30k", "flickr-30k"],
+    "ade20k": ["ade20k", "ade-20k"],
+    "cityscapes": ["cityscapes"],
+    "nyudepthv2": ["nyudepthv2", "nyu-depth-v2", "nyuv2"],
+    "wikitext-103": ["wikitext-103", "wikitext103", "wikitext"],
+    "librispeech": ["librispeech", "libri-speech"],
+    "commonvoice": ["commonvoice", "common-voice"],
+    "c4": ["c4", "colossal-clean-crawled-corpus"]
+  }
+}

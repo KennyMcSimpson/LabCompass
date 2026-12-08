@@ -1,0 +1,15 @@
+{
+  "name": "lab-compass",
+  "displayName": "LabCompass",
+  "version": "0.1.0",
+  "description": "Zero-LLM causal rigor and anti-drift guardrails for AI research agents: 4-slot hypothesis & bidirectional lesion audit, drop-in isolation diff lint, unified external benchmark checker, 12-rule ML AST preflight, and sealed-eval locks.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Initialize a .research/compass.json lock and register our first falsifiable hypothesis",
+    "Run LabCompass preflight, drop-in isolation diff audit, and external benchmark table check",
+    "Verify whether our metric gain also reduced the Step-1 diagnostic lesion"
+  ],
+  "author": "KennyMcSimpson",
+  "homepage": "https://github.com/KennyMcSimpson/LabCompass#readme",
+  "repository": "https://github.com/KennyMcSimpson/LabCompass"
+}
